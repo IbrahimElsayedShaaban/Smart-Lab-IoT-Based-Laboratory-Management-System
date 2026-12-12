@@ -76,10 +76,11 @@ The access authentication workflow:
 ### 3D Laboratory Design
 
 ## Project Images
+## Project Images
 
-![Smart Lab 3D Design 1](SmartLab%203D%20Image%201.jpg)
+![Smart Lab 3D Design 1](Smart-Lab-IOT-Based-Laboratory-Management-System-main/SmartLab%203D%20Image%201.jpg)
 
-![Smart Lab 3D Design 2](SmartLab%203D%20Image%202.jpg)
+![Smart Lab 3D Design 2](Smart-Lab-IOT-Based-Laboratory-Management-System-main/SmartLab%203D%20Image%202.jpg)
 ## 🎓 Graduation Project
 
 **Faculty:** Faculty of Computers and Artificial Intelligence  

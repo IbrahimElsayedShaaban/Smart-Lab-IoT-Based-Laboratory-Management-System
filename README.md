@@ -2,6 +2,14 @@
 
 An IoT-based Smart Laboratory Management System designed to automate laboratory access control, attendance tracking, online examinations, and remote laboratory monitoring.
 
+## Project Status
+
+This repository currently contains project documentation, system design, and supporting materials.
+
+The project was developed as an IoT-based Smart Laboratory Management System integrating RFID authentication, face recognition, attendance management, and laboratory monitoring.
+
+The source code and hardware implementation files are not currently included in this repository.
+
 ## 📌 Project Overview
 
 Smart Lab is an integrated IoT and software solution developed to modernize traditional academic laboratories by improving security, automating administrative tasks, and providing a centralized platform for laboratory management.
